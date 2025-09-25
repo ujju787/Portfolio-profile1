@@ -1,0 +1,373 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    background-color: #1e1e1e;
+    font-family: sans-serif;
+    color: #a0a0a0;
+    line-height: 1.5;
+}
+
+.main-container {
+    display: grid;
+    max-width: 1200px;
+    grid-template-columns: 350px 1fr;
+    gap: 40px;
+    padding: 40px;
+    margin: auto;
+}
+
+
+.sidebar {
+    background-color: #2a2a2a;
+    height: 100vh;
+    position: sticky;
+    top: 10px;
+    border: 1px solid #3a3a3a;
+    border-radius: 16px;
+}
+
+
+.main-content {
+    background-color: #2a2a2a;
+    height: fit-content;
+    border: 1px solid #3a3a3a;
+    border-radius: 16px;
+}
+
+/* profile  */
+.profile {
+    text-align: center;
+    padding: 20px;
+}
+
+.profile img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 1px solid #3a3a3a;
+    transition: all .4s ease-in-out;
+}
+
+.profile img:hover {
+    margin: 10px;
+    box-shadow: 5px 5px 10px #050505;
+    transform: scale(1.05);
+
+}
+
+.profile h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.profile p {
+    background-color: #1e1e1e;
+    padding: 5px 15px;
+    color: #FFBF00;
+    border: 1px solid #3a3a3a;
+    font-size: .8rem;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* contact */
+.contact {
+    padding-top: 20px;
+    margin: 0 30px;
+    border-top: 2px solid #3a3a3a;
+}
+
+.label {
+    font-weight: 500;
+    font-size: .8rem;
+    color: #a0a0a0;
+}
+
+.value {
+    text-decoration: none;
+    color: #e0e0e0;
+}
+
+.email,
+.phone {
+    margin-bottom: 15px;
+}
+
+.social-media {
+    padding-top: 20px;
+    margin: 20px 30px;
+    border-top: 2px solid #3a3a3a;
+    text-align: center;
+}
+
+.social-media img {
+    height: 24px;
+    width: 24px;
+    margin: 5px;
+    filter: invert(0.7);
+    transition: all 0.3s ease;
+}
+
+.social-media img:hover {
+    filter: invert(40.7) sepia(1) saturate(5) hue-rotate(200deg);
+    transform: scale(1.2);
+}
+
+/* main content */
+.main-content {
+    padding: 20px;
+}
+
+/* navigation */
+#navigation {
+    padding: 20px 10px;
+    margin-bottom: 20px;
+    background-color: #2a2a2a;
+    border-radius: 16px;
+    border-bottom: 1px solid #3a3a3a;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+
+}
+
+nav a {
+    text-decoration: none;
+    color: #a0a0a0;
+    font-size: .9rem;
+    transition: all .3s ease-in-out;
+}
+
+.active,
+nav a:hover {
+    color: #FFBF00;
+}
+
+nav a:hover {
+    transform: scale(1.1);
+}
+
+/* about */
+.heading {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #e0e0e0;
+
+}
+
+.line {
+    width: 50px;
+    height: 3px;
+    background-color: #FFBF00;
+    margin-bottom: 20px;
+}
+
+.content {
+    font-size: .9rem;
+    color: #c0c0c0;
+    text-align: justify;
+    margin-bottom: 20px;
+    
+}
+
+/* skills */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+}
+
+.item {
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #3a3a3a;
+    border-radius: 12px;
+    background-color: #1e1e1e;
+    margin-bottom: 30px;
+    transition: all .3s ease-in-out;
+}
+
+.item img {
+    height: 50px;
+    width: 50px;
+    filter: invert(100%) sepia(100%) saturate(100%) hue-rotate(350deg) brightness(100%) contrast(101%);
+    margin-bottom: 10px;
+}
+
+.item:hover {
+    transform: scale(1.07);
+    box-shadow: 0px 0px 5px 3px #0000004d;
+
+}
+
+/* education */
+#education {
+    padding: 0 10px;
+}
+
+.ed-tech {
+    /* padding-left: 20px; */
+    position: relative;
+}
+
+.ed-first {
+    margin-bottom: 30px;
+}
+
+.year {
+    font-size: .8rem;
+    color: #a0a0a0;
+    margin-bottom: 5px;
+}
+
+.degree {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #e0e0e0;
+    margin-bottom: 5px;
+}
+
+.college {
+    font-style: italic;
+    color: #c0c0c0;
+    margin-bottom: 15px;
+}
+
+.learning {
+    color: #c0c0c0;
+}
+
+/* circle */
+.ed-first,
+.ed-second {
+    margin-bottom: 30px;
+    padding-left: 30px;
+    position: relative;
+}
+
+.circle {
+    width: 12px;
+    height: 12px;
+    border: 3px solid #FFBF00;
+    border-radius: 50%;
+    margin-top: 10px;
+    position: absolute;
+    top: 1.4rem;
+    left: 0;
+    z-index: 2;
+}
+
+.liner {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 4px;
+    border: 2px solid #3a3a3a;
+    
+}
+
+/* projects/portfolio */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    
+}
+
+.project {
+    border: 1px solid #3a3a3a;
+    border-radius: 12px;
+    padding: 10px;
+    overflow: hidden;
+    background-color: #1e1e1e;
+    transition: all .3s ease-in-out;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 0px 5px 3px #0000004d;
+}
+
+.project img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    
+}
+
+.cards {
+    padding: 10px 0;
+}
+
+.cards h3 {
+    font-size: 1.1rem;
+    color: #e0e0e0;
+    margin-bottom: 10px;
+}
+
+.cards p {
+    color: #a0a0a0;
+    line-height: 1.6;
+}
+.cards a{
+    text-decoration: none;
+    color: #FFBF00;
+}
+
+.cards .btn {
+    background-color: #ffbf001a;
+    padding: 5px 10px;
+    font-size: .75rem;
+    border-radius: 10px 0 5px 0px;
+    margin-top: 10px;
+    margin-right:5px;
+    transition: all .3s ease-in-out;
+    
+}
+.cards .btn:hover {
+    margin-top: 10px;
+    transform: scale(1.1);
+    
+    box-shadow: 0px 0px 5px 3px #0000004d;
+}
+/* responsive*/
+ @media screen and (max-width:1200px) {
+    .main-container{
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .sidebar{
+        position: static;
+        height: auto;
+    }
+}
+
+@media screen and (max-width:750px) {
+    .project-container{
+        grid-template-columns: 1fr;
+    }
+
+    #navigation nav {
+        /* Adjust nav for smaller screens */
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .sidebar{
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+    }
+}
